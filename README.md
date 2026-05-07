@@ -1,4 +1,4 @@
-# 🚀 API Gestión de Productos PRO
+# 🚀 API Gestión de Productos
 
 API REST profesional desarrollada en ASP.NET Core con autenticación JWT, roles de usuario y administración completa de productos.
 
